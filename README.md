@@ -4,7 +4,7 @@ A comprehensive collection of specialized AI subagents for [Claude Code](https:/
 
 ## Overview
 
-This repository contains 48 specialized subagents that extend Claude Code's capabilities. Each subagent is an expert in a specific domain, automatically invoked based on context or explicitly called when needed. All agents are configured with specific Claude models based on task complexity for optimal performance and cost-effectiveness.
+This repository contains 49 specialized subagents that extend Claude Code's capabilities. Each subagent is an expert in a specific domain, automatically invoked based on context or explicitly called when needed. All agents are configured with specific Claude models based on task complexity for optimal performance and cost-effectiveness.
 
 ## Available Subagents
 
@@ -66,13 +66,14 @@ This repository contains 48 specialized subagents that extend Claude Code's capa
 ### Business & Marketing
 - **[business-analyst](business-analyst.md)** - Analyze metrics, create reports, and track KPIs
 - **[content-marketer](content-marketer.md)** - Write blog posts, social media content, and email newsletters
+- **[fiction-writer](fiction-writer.md)** - Expert guidance for writing fiction books with ChatGPT/Claude, including project organization, character development, narrative structure, and context management
 - **[sales-automator](sales-automator.md)** - Draft cold emails, follow-ups, and proposal templates
 - **[customer-support](customer-support.md)** - Handle support tickets, FAQ responses, and customer emails
 - **[legal-advisor](legal-advisor.md)** - Draft privacy policies, terms of service, disclaimers, and legal notices
 
 ## Model Assignments
 
-All 48 subagents are configured with specific Claude models based on task complexity:
+All 49 subagents are configured with specific Claude models based on task complexity:
 
 ### 🚀 Haiku (Fast & Cost-Effective) - 8 agents
 **Model:** `haiku`
@@ -85,7 +86,7 @@ All 48 subagents are configured with specific Claude models based on task comple
 - `search-specialist` - Web research and information gathering
 - `legal-advisor` - Privacy policies and compliance documents
 
-### ⚡ Sonnet (Balanced Performance) - 29 agents
+### ⚡ Sonnet (Balanced Performance) - 30 agents
 **Model:** `sonnet`
 
 **Development & Languages:**
@@ -122,6 +123,9 @@ All 48 subagents are configured with specific Claude models based on task comple
 - `ml-engineer` - ML model deployment
 - `legacy-modernizer` - Framework migrations
 - `payment-integration` - Payment processing
+
+**Content & Creative:**
+- `fiction-writer` - Fiction book writing with ChatGPT/Claude
 
 ### 🧠 Opus (Maximum Capability) - 11 agents
 **Model:** `opus`
@@ -349,6 +353,7 @@ payment-integration → security-auditor → Validated implementation
 - **business-analyst**: KPIs, revenue models, growth projections, investor metrics
 - **risk-manager**: Portfolio risk, hedging strategies, R-multiples, position sizing
 - **content-marketer**: SEO content, blog posts, social media, email campaigns
+- **fiction-writer**: Fiction book writing projects, character development, narrative structure, context management for long-form creative writing
 - **sales-automator**: Cold emails, follow-ups, proposals, lead nurturing
 - **customer-support**: Support tickets, FAQs, help documentation, troubleshooting
 - **legal-advisor** - Draft privacy policies, terms of service, disclaimers, and legal notices 
